@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # ==============================================================================
-#  OB56 ABIR GLORY BOT — Master Web System & Core Server
+#  BAYZID 777 — Master Web System & Core Server
 #  Developer & Owner: Abir (Dev Abir)
 #  Mode: Battle Royale (BR Rank Glory) | Architecture: AIOHTTP Web
 #
@@ -142,19 +142,19 @@ def print_colored(text: str, color: str = Colors.WHITE):
 
 
 def print_success(text: str):
-    print_colored(f"[ABIR OK] {text}", Colors.GREEN)
+    print_colored(f"[BAYZID 777 OK] {text}", Colors.GREEN)
 
 
 def print_error(text: str):
-    print_colored(f"[ABIR ERR] {text}", Colors.RED)
+    print_colored(f"[BAYZID 777 ERR] {text}", Colors.RED)
 
 
 def print_warning(text: str):
-    print_colored(f"[ABIR WARN] {text}", Colors.YELLOW)
+    print_colored(f"[BAYZID 777 WARN] {text}", Colors.YELLOW)
 
 
 def print_info(text: str):
-    print_colored(f"[ABIR INFO] {text}", Colors.CYAN)
+    print_colored(f"[BAYZID 777 INFO] {text}", Colors.CYAN)
 
 
 # ==================== BOT STATE ====================
@@ -194,7 +194,7 @@ class BotState:
                 self.logs = self.logs[-600:]
             lvl = (level or "info").lower()
             color = Colors.CYAN if lvl == "info" else (Colors.GREEN if lvl in ("success", "ok") else (Colors.RED if lvl == "error" else Colors.YELLOW))
-            print_colored(f"[{t}] [ABIR-{lvl.upper()}] {msg}", color)
+            print_colored(f"[{t}] [BAYZID 777-{lvl.upper()}] {msg}", color)
         except Exception:
             pass
 
@@ -869,11 +869,11 @@ async def serve_index(request):
         if os.path.exists(path):
             with open(path, "r", encoding="utf-8") as f:
                 return aiohttp.web.Response(text=f.read(), content_type="text/html")
-    return aiohttp.web.Response(text="<h1>OB56 ABIR GLORY BOT</h1><p>index.html not found</p>", content_type="text/html")
+    return aiohttp.web.Response(text="<h1>BAYZID 777</h1><p>index.html not found</p>", content_type="text/html")
 
 
 async def api_ping(request):
-    return aiohttp.web.json_response({"pong": True, "app": "OB56 ABIR GLORY BOT", "author": "Dev Abir", "version": "OB56"})
+    return aiohttp.web.json_response({"pong": True, "app": "BAYZID 777", "author": "Dev Abir", "version": "OB56"})
 
 
 def _resolve_weekly_baseline(ch: dict, cur_t: int, cur_w: int) -> int:
@@ -2366,7 +2366,7 @@ def create_web_app() -> aiohttp.web.Application:
 
 async def main():
     print_colored("================================================================", Colors.MAGENTA)
-    print_colored("              OB56 ABIR GLORY BOT  |  by Dev Abir               ", Colors.MAGENTA)
+    print_colored("                    BAYZID 777                         ", Colors.MAGENTA)
     print_colored("  [WARNING] Exclusive Property of Abir (Dev Abir).              ", Colors.YELLOW)
     print_colored("  Stealing or rebranding under another credit is prohibited!    ", Colors.YELLOW)
     print_colored("================================================================", Colors.MAGENTA)
@@ -2379,7 +2379,7 @@ async def main():
     site = aiohttp.web.TCPSite(runner, WEB_HOST, WEB_PORT)
     await site.start()
 
-    print_success(f"OB56 ABIR GLORY BOT Online -> http://localhost:{WEB_PORT}")
+    print_success(f"BAYZID 777 Online -> http://localhost:{WEB_PORT}")
     print_info(f"Unified Web Portal (All 4 Panels) : http://localhost:{WEB_PORT}/")
 
     existing_teams = load_all_team_files()
@@ -2471,7 +2471,7 @@ if __name__ == "__main__":
     try:
         asyncio.run(main())
     except KeyboardInterrupt:
-        print_warning("OB56 ABIR GLORY BOT stopped.")
+        print_warning("BAYZID 777 stopped.")
     finally:
         try:
             br_engine.shutdown_udp_shards()
